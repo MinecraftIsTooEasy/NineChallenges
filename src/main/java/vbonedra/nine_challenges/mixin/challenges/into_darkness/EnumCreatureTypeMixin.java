@@ -11,7 +11,7 @@ import vbonedra.nine_challenges.challenge.Challenges;
 public class EnumCreatureTypeMixin {
 
     @ModifyReturnValue(method = "getMaxNumberOfCreature", at = @At("RETURN"))
-    private int intoDarkness$increaseMonsterMax(int original) {
+    private int getMaxNumberOfCreature_MoreMonsters(int original) {
         if (Challenges.isChallengeEnabled(Challenge.INTO_DARKNESS)) {
             if ((Object) this == EnumCreatureType.monster) {
                 return (int) (original * 1.5);

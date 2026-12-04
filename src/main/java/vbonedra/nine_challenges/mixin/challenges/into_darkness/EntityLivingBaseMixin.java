@@ -19,7 +19,7 @@ import static vbonedra.nine_challenges.NineChallengesMod.NINE_CHALLENGES_MOD_ID;
 public abstract class EntityLivingBaseMixin extends Entity {
 
     @Unique private static final UUID darknessSlownessUUID = UUID.nameUUIDFromBytes((NINE_CHALLENGES_MOD_ID+":darkness_slow").getBytes(StandardCharsets.UTF_8));
-    @Unique private static final double darknessSlownessAdd = -0.2D;
+    @Unique private static final double darknessSlownessAdd = -0.5D;
 
     @Shadow public abstract BaseAttributeMap getAttributeMap();
     @Shadow public abstract boolean isPotionActive(Potion par1Potion);
