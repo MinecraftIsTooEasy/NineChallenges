@@ -17,10 +17,12 @@ import vbonedra.nine_challenges.challenge.Challenges;
 import vbonedra.nine_challenges.gui.ChallengesGui;
 import vbonedra.nine_challenges.gui.GrailButton;
 
+import static vbonedra.nine_challenges.NineChallengesMod.NINE_CHALLENGES_MOD_ID;
+
 @Mixin(GuiCreateWorld.class)
 public abstract class GuiCreateWorldMixin extends GuiScreen implements ChallengeHolder {
 
-    @Unique private static final int BUTTON_OPEN_CHALLENGE_GUI_ID = 6847; // TODO: find a better way of setting id, hardcoded value is too hostile
+    @Unique private static final int BUTTON_OPEN_CHALLENGE_GUI_ID = NINE_CHALLENGES_MOD_ID.hashCode();
     @Unique private GuiButton buttonOpenChallengeGui;
     @Unique private int challengeMask;
 

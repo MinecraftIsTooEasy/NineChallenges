@@ -14,7 +14,7 @@ import static vbonedra.nine_challenges.NineChallengesMod.NINE_CHALLENGES_MOD_ID;
 public final class NineChallengesNetwork {
     private NineChallengesNetwork() {}
 
-    public static final String CHANNEL = NINE_CHALLENGES_MOD_ID; // TODO: use ResourceLocation
+    public static final ResourceLocation CHALLENGE_MASK = new ResourceLocation(NINE_CHALLENGES_MOD_ID + ":challengeMask");
     public static final ResourceLocation HOSTILE_CHAMPION_TYPE = new ResourceLocation(NINE_CHALLENGES_MOD_ID + ":hostileChampionType");
 
     public static void init() {
@@ -26,12 +26,12 @@ public final class NineChallengesNetwork {
     // send world data to player
     public static void sendChallengeMask(ServerPlayer player, int mask) {
         byte[] data = ByteBuffer.allocate(4).putInt(mask).array();
-        player.playerNetServerHandler.sendPacketToPlayer(new Packet250CustomPayload(CHANNEL, data));
+        player.playerNetServerHandler.sendPacketToPlayer(new Packet250CustomPayload(CHALLENGE_MASK.getResourcePath(), data));
     }
 
     // check if its right packet + save to client
     public static boolean receiveChallengeMask(Packet250CustomPayload packet) {
-        if (!CHANNEL.equals(packet.channel) || packet.data == null || packet.data.length < 4) {
+        if (!CHALLENGE_MASK.getResourcePath().equals(packet.channel) || packet.data == null || packet.data.length < 4) {
             return false;
         }
         Challenges.setClientMask(ByteBuffer.wrap(packet.data).getInt());
