@@ -4,6 +4,13 @@ Adds 9 challenges inspired by Shattered Pixel Dungeon Challenges.
 
 ---
 
+## Dependencies
+- fishmodloader: 3.4.0+
+- rusted_iron_core: 1.3.5+
+- manylib: 2.3.0+
+
+---
+
 # Challenges
 
 ## Badder Bosses
