@@ -22,12 +22,12 @@ Adds 9 challenges inspired by Shattered Pixel Dungeon Challenges.
 `You aren't the only who can level up.`
 - Hostile champions spawn across the whole world
 - One in ten creatures acquire one of six special champion types:
-    - Blazing — +25% damage, attacks set victim on fire for 4 seconds, explodes in flames on death
-    - Projecting — +25% damage, +50% reach
-    - Antimagic — takes 35% less damage, can't be harmed if weapon involves magic
-    - Giant — twice the size, +25% reach, takes 50% less damage, drops extra loot
-    - Blessed — regenerates four times faster, can't be harmed without magic or silver aspects
-    - Growing — grows stronger the longer it fights, starting with +20% damage and effective health up to +300%
+    - Blazing - +25% damage, attacks set victim on fire for 4 seconds, explodes in flames on death, immune to fire and lava
+    - Projecting - +25% damage, +50% reach
+    - Antimagic - +50% health, can't be harmed if weapon involves magic
+    - Giant - twice the size, +25% reach, +400% health, drops 4 times more loot, creeper explosions twice as strong
+    - Blessed - regenerates four times faster, can't be harmed by attacks without magic or silver aspects
+    - Growing - grows stronger the longer it fights, starting with +20% damage and effective health up to +300%
 
 ## On Diet
 `Food's already scarce, but you have to watch your portions as well!`
@@ -35,6 +35,7 @@ Adds 9 challenges inspired by Shattered Pixel Dungeon Challenges.
 - Satiation is halved, but never disappears
 - Proteins and Phytonutrients are thirded
 - If Nutrition leaves remainder after thirding, Satiation increases by 1
+- Nutrition from bowl foods is halved instead of thirded
 - Minimal nutrition is 5 half-shanks instead of 6
 - Every 5 levels minimal nutrition increases by half a shank
 
@@ -53,30 +54,31 @@ Adds 9 challenges inspired by Shattered Pixel Dungeon Challenges.
 ## Barren Land
 `There seems to be no healthy plants left in this accursed world...`
 - The world looks sick
-- Tree crowns are thin and small
-- Leaves drop fruits only when mined with effective tool
+- Trees can't keep large amount of leaves, bigger ones don't even have any
+- Leaves drop fruits only when mined with effective tool, otherwise sticks
 - Saplings die
-- 75% of flowers replaced by dead bushes
+- Flowers are replaced by dead bushes
 - Pumpkins barely spawn
-- Cacti barely spawn
+- Cacti and sugarcane are scarce
 - Crops grow only on fertilized farmland, and every growth consumes manure
 - Grass drops seed with 10% chance when mined by effective tool
+- Lakes and Underworld are drier
 
 ## Swarm Intelligence
 `Watch your back, they are going to follow you.`
-- Monsters share location of their target to nearby monsters
+- Monsters share location of targeted player with nearby monsters
 
 ## Into Darkness
 `You can barely see past your nose.`
 - True darkness just like in RemoteDarkness mod
 - New moon's light is too dark to see anything
-- Hell is in darkness
-- In darkness hostiles spawn 12 times closer to player instead of 3 times closer
-- Being in darkness slows player down by 20%
+- Hell and End are in darkness
+- Moving in darkness is twice as hard
+- There are 50% more monsters in the world
 
 ## Forbidden Runes
 `What a great world of magic! Huh? You forgot to learn the language?!`
-- Enchantment language is incomprehensible, as well as Enchanting Table
+- Enchantment language is incomprehensible, and Enchanting Table can't be used
 - Anvils could be used to work with magic
 - It's still possible to carve runes on stones
 
