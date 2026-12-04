@@ -1,13 +1,19 @@
 accessWidener v2 named
 
-# would be great to add comments with purposes
+# GuiWorldSlotMixin
 accessible class net/minecraft/GuiWorldSlot
+
+# GuiWorldSlotMixin
 accessible field net/minecraft/GuiScreen fontRenderer Lnet/minecraft/FontRenderer;
+
+# GuiIngameMixin (on_diet)
 accessible method net/minecraft/GuiIngame func_110327_a (II)V
+
+# GuiEnchantmentMixin (forbidden_runes)
 accessible field net/minecraft/GuiEnchantment enchantingTableGuiTextures Lnet/minecraft/ResourceLocation;
-accessible method net/minecraft/WorldGenerator setBlockAndMetadata (Lnet/minecraft/World;IIIII)V
+
+# champion mixins (blazing, growing, projecting)
 accessible method net/minecraft/Damage getResponsibleEntity ()Lnet/minecraft/Entity;
-accessible method net/minecraft/EntityLiving isAIEnabled ()Z
+
+# giant EntityMixin
 accessible method net/minecraft/Entity setSize (FF)V
-accessible method net/minecraft/EntityCubic setSize (I)V
-accessible class net/minecraft/EntityAITaskEntry
