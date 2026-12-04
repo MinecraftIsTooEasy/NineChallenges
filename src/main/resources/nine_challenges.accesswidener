@@ -1,19 +1,21 @@
 accessWidener v2 named
 
-# GuiWorldSlotMixin
+# vbonedra.nine_challenges.mixin.gui.GuiWorldSlotMixin
 accessible class net/minecraft/GuiWorldSlot
 
-# GuiWorldSlotMixin
+# vbonedra.nine_challenges.mixin.gui.GuiWorldSlotMixin
 accessible field net/minecraft/GuiScreen fontRenderer Lnet/minecraft/FontRenderer;
 
-# GuiIngameMixin (on_diet)
+# vbonedra.nine_challenges.mixin.challenges.on_diet.GuiIngameMixin
 accessible method net/minecraft/GuiIngame func_110327_a (II)V
 
-# GuiEnchantmentMixin (forbidden_runes)
+# vbonedra.nine_challenges.mixin.challenges.forbidden_runes.GuiEnchantmentMixin
 accessible field net/minecraft/GuiEnchantment enchantingTableGuiTextures Lnet/minecraft/ResourceLocation;
 
-# champion mixins (blazing, growing, projecting)
+# vbonedra.nine_challenges.mixin.challenges.hostile_champions.blazing.EntityLivingBaseMixin
+# vbonedra.nine_challenges.mixin.challenges.hostile_champions.growing.EntityLivingBaseMixin
+# vbonedra.nine_challenges.mixin.challenges.hostile_champions.projecting.EntityLivingBaseMixin
 accessible method net/minecraft/Damage getResponsibleEntity ()Lnet/minecraft/Entity;
 
-# giant EntityMixin
+# vbonedra.nine_challenges.mixin.challenges.hostile_champions.giant.EntityMixin
 accessible method net/minecraft/Entity setSize (FF)V
