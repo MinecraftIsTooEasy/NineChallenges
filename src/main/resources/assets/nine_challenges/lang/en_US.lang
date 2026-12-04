@@ -16,11 +16,26 @@ gui.enchanting.gibberish.9=Ooh fancy.
 # challenges
 challenge.badder_bosses.title=Badder Bosses
 challenge.badder_bosses.description.short="Bosses are much tougher with this challenge!"
-challenge.badder_bosses.description.detailed=§5Ender Dragon§r:\n+50% max health\n+15% extra pillars in the End.\nExtra pillars and 25% of regular pillars have a second crystal embedded mid-pillar.\nCrystals stand on top of netherrack.\n§8Wither§r:\n+35% max health\nSenses targets through walls.\n15% of normal skulls become blue.
+challenge.badder_bosses.description.detailed=§5Ender Dragon§r:
++50% max health
++15% extra pillars in the End.
+Extra pillars and 25% of regular pillars have a second crystal embedded mid-pillar.
+Crystals stand on top of netherrack.
+§8Wither§r:
++35% max health
+Senses targets through walls.
+15% of normal skulls become blue.
 
 challenge.hostile_champions.title=Hostile Champions
 challenge.hostile_champions.description.short="You aren't the only who can level up."
-challenge.hostile_champions.description.detailed=Hostile champions spawn across the whole world.\nOne in ten creatures acquire one of six special champion types:\n§6Blazing§r - +25% damage, attacks set victim on fire for 4 seconds, explodes in flames on death\n§5Projecting§r - +25% damage, +50% reach\n§aAntimagic§r - +50% health, can't be harmed if weapon involves magic\n§bGiant§r - twice the size, +25% reach, +400% health, drops 4 times more loot\n§eBlessed§r - regenerates four times faster, can't be harmed without magic or silver aspects\n§cGrowing§r - grows stronger the longer it fights, starting with +20% damage and effective health up to +300%
+challenge.hostile_champions.description.detailed=Hostile champions spawn across the whole world.
+One in ten creatures acquire one of six special champion types:
+§6Blazing§r - +25% damage, attacks set victim on fire for 4 seconds, explodes in flames on death
+§5Projecting§r - +25% damage, +50% reach
+§aAntimagic§r - +50% health, can't be harmed if weapon involves magic
+§bGiant§r - twice the size, +25% reach, +400% health, drops 4 times more loot
+§eBlessed§r - regenerates four times faster, can't be harmed without magic or silver aspects
+§cGrowing§r - grows stronger the longer it fights, starting with +20% damage and effective health up to +300%
 entity.challenge.hostile_champions.blazing.name=Blazing
 entity.challenge.hostile_champions.projecting.name=Projecting
 entity.challenge.hostile_champions.antimagic.name=Antimagic
@@ -30,19 +45,38 @@ entity.challenge.hostile_champions.growing.name=Growing
 
 challenge.on_diet.title=On Diet
 challenge.on_diet.description.short="Food's already scarce, but you have to watch your portions as well!"
-challenge.on_diet.description.detailed=Nutrition is thirded.\nSatiation is halved, but never disappears.\nProteins and Phytonutrients are thirded.\nIf Nutrition leaves remainder after thirding, Satiation increases by 1.\nMinimal nutrition is 5 half-shanks instead of 6.\nEvery 5 levels minimal nutrition increases by half a shank.\nNutrition from bowl foods is halved instead of thirded.
+challenge.on_diet.description.detailed=Nutrition is thirded.
+Satiation is halved, but never disappears.
+Proteins and Phytonutrients are thirded.
+If Nutrition leaves remainder after thirding, Satiation increases by 1.
+Minimal nutrition is 5 half-shanks instead of 6.
+Every 5 levels minimal nutrition increases by half a shank.
+Nutrition from bowl foods is halved instead of thirded.
 
 challenge.faith_is_my_armor.title=Faith is My Armor
 challenge.faith_is_my_armor.description.short="Take on the world with nothing but some leather to protect you."
-challenge.faith_is_my_armor.description.detailed=All armor after leather is drastically worse, yet better armor still could be forged.\nProtection enchantment is half as efficient.\nResistance effect is half as efficient.\nSpecial protections are untouched.
+challenge.faith_is_my_armor.description.detailed=All armor after leather is drastically worse, yet better armor still could be forged.
+Protection enchantment is half as efficient.
+Resistance effect is half as efficient.
+Special protections are untouched.
 
 challenge.pharmacophobia.title=Pharmacophobia
 challenge.pharmacophobia.description.short="Imagine how awful it is to be allergic to every illness cure. No need to imagine though."
-challenge.pharmacophobia.description.detailed=Potions and consumables which gave Regeneration and Instant Health effects would now give Poison and Instant Damage effects respectively.\nThis change affects only player.
+challenge.pharmacophobia.description.detailed=Potions and consumables which gave Regeneration and Instant Health effects would now give Poison and Instant Damage effects respectively.
+This change affects only player.
 
 challenge.barren_land.title=Barren Land
 challenge.barren_land.description.short="There seems to be no healthy plants left in this accursed world..."
-challenge.barren_land.description.detailed=The world looks sick.\nTrees can't keep large amount of leaves, bigger ones don't even have any!\nLeaves drop fruits only when mined with effective tool.\nSaplings die.\nNo flowers spawn.\nPumpkins barely spawn.\nCacti barely spawn.\nCrops grow only on fertilized farmland, and every growth consumes manure.\nGrass drops seed with 10% chance when mined by effective tool.\nLakes and Underworld are drier.
+challenge.barren_land.description.detailed=The world looks sick.
+Trees can't keep large amount of leaves, bigger ones don't even have any!
+Leaves drop fruits only when mined with effective tool.
+Saplings die.
+No flowers spawn.
+Pumpkins barely spawn.
+Cacti barely spawn.
+Crops grow only on fertilized farmland, and every growth consumes manure.
+Grass drops seed with 10% chance when mined by effective tool.
+Lakes and Underworld are drier.
 
 challenge.swarm_intelligence.title=Swarm Intelligence
 challenge.swarm_intelligence.description.short="Watch your back, they are going to follow you."
@@ -50,9 +84,15 @@ challenge.swarm_intelligence.description.detailed=Monsters share location of the
 
 challenge.into_darkness.title=Into Darkness
 challenge.into_darkness.description.short="You can barely see past your nose."
-challenge.into_darkness.description.detailed=True darkness.\nNew moon's light is too dark to see anything\nHell and End is in darkness.\nMoving in darkness is twice as hard.\nThere are 50% more monsters in the world.
+challenge.into_darkness.description.detailed=True darkness.
+New moon's light is too dark to see anything
+Hell and End is in darkness.
+Moving in darkness is twice as hard.
+There are 50% more monsters in the world.
 
 challenge.forbidden_runes.title=Forbidden Runes
 challenge.forbidden_runes.description.short="What a great world of magic! Huh? You forgot to learn the language?!"
-challenge.forbidden_runes.description.detailed=Enchantment language is incomprehensible, as well as Enchanting Table.\nAnvils could be used to work with magic.\nIt's still possible to carve runes on stones.
+challenge.forbidden_runes.description.detailed=Enchantment language is incomprehensible, as well as Enchanting Table.
+Anvils could be used to work with magic.
+It's still possible to carve runes on stones.
 
