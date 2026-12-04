@@ -16,12 +16,12 @@ import static vbonedra.nine_challenges.challenge.Challenges.isChallengeEnabled;
 public abstract class EntityMixin {
 
     @Inject(method = "isImmuneTo(Lnet/minecraft/DamageSource;)Z", at = @At("RETURN"), cancellable = true)
-    private void isImmuneTo_Antimagic(DamageSource damageSource, CallbackInfoReturnable<Boolean> cir) {
+    private void isImmuneTo_Antimagic(DamageSource damage_source, CallbackInfoReturnable<Boolean> cir) {
         if (!isChallengeEnabled(Challenge.HOSTILE_CHAMPIONS)) return;
 
         if (this instanceof IHostileChampionType iHostileChampionType) {
             if (iHostileChampionType.NC$getHostileChampionType() == HostileChampion.Antimagic) {
-                if (!cir.getReturnValue() && damageSource.hasMagicAspect()) {
+                if (!cir.getReturnValue() && damage_source.hasMagicAspect()) {
                     cir.setReturnValue(true);
                 }
             }
