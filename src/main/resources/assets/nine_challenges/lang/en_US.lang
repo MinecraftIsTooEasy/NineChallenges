@@ -30,11 +30,11 @@ entity.challenge.hostile_champions.growing.name=Growing
 
 challenge.on_diet.title=On Diet
 challenge.on_diet.description.short="Food's already scarce, but you have to watch your portions as well!"
-challenge.on_diet.description.detailed=Nutrition is thirded.\nSatiation is halved, but never disappears.\nProteins, and Phytonutrients are thirded.If Nutrition leaves remainder after thirding, Satiation increases by 1.\nMinimal nutrition is 5 half-shanks instead of 6.\nEvery 5 levels minimal nutrition increases by half a shank.\nNutrition from bowl foods is halved instead of thirded.
+challenge.on_diet.description.detailed=Nutrition is thirded.\nSatiation is halved, but never disappears.\nProteins, and Phytonutrients are thirded.\nIf Nutrition leaves remainder after thirding, Satiation increases by 1.\nMinimal nutrition is 5 half-shanks instead of 6.\nEvery 5 levels minimal nutrition increases by half a shank.\nNutrition from bowl foods is halved instead of thirded.
 
 challenge.faith_is_my_armor.title=Faith is My Armor
 challenge.faith_is_my_armor.description.short="Take on the world with nothing but some leather to protect you."
-challenge.faith_is_my_armor.description.detailed=All armor after leather is drastically worse, yet better armor still could be forged.Protection enchantment is half as efficient.\nResistance effect is half as efficient.\nSpecial protections are untouched.
+challenge.faith_is_my_armor.description.detailed=All armor after leather is drastically worse, yet better armor still could be forged.\nProtection enchantment is half as efficient.\nResistance effect is half as efficient.\nSpecial protections are untouched.
 
 challenge.pharmacophobia.title=Pharmacophobia
 challenge.pharmacophobia.description.short="Imagine how awful it is to be allergic to every illness cure. No need to imagine though."
@@ -42,7 +42,7 @@ challenge.pharmacophobia.description.detailed=Potions and consumables which gave
 
 challenge.barren_land.title=Barren Land
 challenge.barren_land.description.short="There seems to be no healthy plants left in this accursed world..."
-challenge.barren_land.description.detailed=The world looks sick.\nTrees can't keep large amount of leaves, bigger ones don't even have any!\nLeaves drop fruits only when mined with effective tool, otherwise sticks.Saplings die.\nFlowers are replaced by dead bushes.\nPumpkins barely spawn.\nCacti and sugarcane are scarce.\nCrops grow only on fertilized farmland, and every growth consumes manure.\nGrass drops seed with 10% chance when mined by effective tool.\nLakes and Underworld are drier.
+challenge.barren_land.description.detailed=The world looks sick.\nTrees can't keep large amount of leaves, bigger ones don't even have any!\nLeaves drop fruits only when mined with effective tool, otherwise sticks.\nSaplings die.\nFlowers are replaced by dead bushes.\nPumpkins barely spawn.\nCacti and sugarcane are scarce.\nCrops grow only on fertilized farmland, and every growth consumes manure.\nGrass drops seed with 10% chance when mined by effective tool.\nLakes and Underworld are drier.
 
 challenge.swarm_intelligence.title=Swarm Intelligence
 challenge.swarm_intelligence.description.short="Watch your back, they are going to follow you."
